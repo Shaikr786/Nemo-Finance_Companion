@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Nemo",
+    "slug": "nemo-finance-companion",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.humanityfounders.nemo",
+      "adaptiveIcon": {
+        "backgroundColor": "#F2F7F4"
+      },
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Allow Nemo to listen when you choose voice onboarding.",
+          "speechRecognitionPermission": "Allow Nemo to transcribe the voice answers you choose to provide.",
+          "androidSpeechServicePackages": [
+            "com.google.android.googlequicksearchbox",
+            "com.google.android.tts"
+          ]
+        }
+      ],
+      "expo-notifications",
+      "expo-asset",
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "91f495a8-ced9-4228-a1cf-3182850db463"
+      }
+    },
+    "owner": "shaik_r"
+  }
+}
