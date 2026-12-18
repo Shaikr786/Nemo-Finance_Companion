@@ -53,6 +53,15 @@ For an installable preview APK, this project uses the `preview` profile:
 npx eas-cli build --platform android --profile preview
 ```
 
+The EAS project ID in `app.json` belongs to the published demo. If you fork this repository and want to build under your own Expo account, sign in and link your own EAS project first:
+
+```powershell
+npx eas-cli login
+npx eas-cli init
+```
+
+`eas init` updates the local Expo project link. Keep the published demo APK link above if you only want to install and try the existing build.
+
 ## How Nemo works
 
 The app calculates balances and summaries from the profile estimates and transactions saved on the device. Nemo's current replies use local intent matching and finance calculations; this prototype does not call a hosted generative AI model or a bank API. Voice is used to transcribe and review input before it is applied.
