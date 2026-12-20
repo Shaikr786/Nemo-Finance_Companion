@@ -4,7 +4,12 @@ Nemo is a React Native and Expo Android prototype for understanding monthly cash
 
 ## Try the Android app
 
-[**Download or install the latest Android APK**](https://expo.dev/accounts/shaik_r/projects/nemo-finance-companion/builds/daea6351-5861-4bf4-904e-272a0f9dfddd)
+[**Download or install the latest Android APK from the Build Artifact**](https://expo.dev/accounts/shaik_r/projects/nemo-finance-companion/builds/daea6351-5861-4bf4-904e-272a0f9dfddd)
+
+or 
+
+[**Download APK file directly**](https://drive.google.com/file/d/1jcDoECJ_w2xT2FG9hZ4EPW0IyvxrUpv6/view?usp=sharing)
+
 
 Open the link on an Android device and follow Expo's install instructions. This is a standalone preview build; it does not need the development server running.
 
