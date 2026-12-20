@@ -19,6 +19,12 @@ Open the link on an Android device and follow Expo's install instructions. This 
 - Ask Nemo questions grounded in the financial information saved in the app; revisit local conversation history.
 - Switch between light and dark appearance.
 
+## Watch the Demo
+[**Presentation Video**](https://www.youtube.com/watch?v=UU-iTowmVkI)
+
+The above link helps you provide a walk-through of the entire application.
+
+
 ## Tech stack
 
 - React Native 0.79 and Expo SDK 53
